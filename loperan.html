@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy Birthday Rann</title>
+<style>
+  body {
+    margin: 0;
+    background: radial-gradient(circle at center, #ffdde1, #ee9ca7);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+    font-family: 'Poppins', sans-serif;
+  }
+
+  svg {
+    width: 60vmin;
+    height: 60vmin;
+    animation: rotate 10s linear infinite;
+  }
+
+  @keyframes rotate {
+    100% { transform: rotate(360deg); }
+  }
+
+  text {
+    font-size: 18px;
+    font-weight: bold;
+    fill: url(#rainbow);
+    font-family: 'Poppins', sans-serif;
+  }
+
+  .center-text {
+    position: absolute;
+    text-align: center;
+    font-size: 1.8em;
+    font-weight: bold;
+    color: #fff;
+    text-shadow: 0 0 10px #ff0066;
+    pointer-events: none;
+  }
+
+  .message {
+    margin-top: 20px;
+    text-align: center;
+    font-size: 1.1em;
+    color: white;
+    text-shadow: 0 0 5px #ff0066;
+    max-width: 90%;
+  }
+</style>
+</head>
+<body>
+
+<div style="position: relative;">
+  <svg viewBox="-150 -150 300 300">
+    <defs>
+      <!-- Warna pelangi untuk teks keliling -->
+      <linearGradient id="rainbow" x1="0%" y1="0%" x2="100%" y2="0%">
+        <stop offset="0%" stop-color="red">
+          <animate attributeName="stop-color" values="red;orange;yellow;green;blue;indigo;violet;red" dur="6s" repeatCount="indefinite" />
+        </stop>
+        <stop offset="100%" stop-color="violet">
+          <animate attributeName="stop-color" values="violet;red;orange;yellow;green;blue;indigo;violet" dur="6s" repeatCount="indefinite" />
+        </stop>
+      </linearGradient>
+      <!-- Bentuk love -->
+      <path id="heartPath" d="
+        M 0 -60
+        C -70 -120, -150 -40, 0 100
+        C 150 -40, 70 -120, 0 -60
+        Z" />
+    </defs>
+
+    <!-- Teks mengelilingi love -->
+    <text>
+      <textPath href="#heartPath" startOffset="0%">
+        Happy birthday Rann ♥ Happy birthday Rann ♥ Happy birthday Rann ♥
+      </textPath>
+    </text>
+  </svg>
+
+  <!-- Teks di tengah love -->
+  <div class="center-text" style="top: 50%; left: 50%; transform: translate(-50%, -50%);">
+    Happy birthday Rann
+  </div>
+</div>
+
+<!-- Pesan panjang di bawah love -->
+<div class="message">
+  Panjang umur, sehat selalu, bahagia terus, rezeki lancar, sukses selalu, dan semoga semua impianmu tercapai! 🎉
+</div>
+
+</body>
+</html>
